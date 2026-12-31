@@ -136,3 +136,38 @@ h2{font-size:clamp(42px,5.7vw,87px);line-height:.99;max-width:900px}h2 em{font-s
  .hero-footer{padding-block:8px 7px;gap:6px 14px}
  .hero-footer b{font-size:33px}
 }
+
+
+/* Mobile editorial direction: asymmetric two-line wordmark and an analyst's
+   typewriter-style field note. Desktop and the live data sculpture are untouched. */
+@media(max-width:760px){
+ .hero-inner{padding-top:26px;gap:25px}
+ .hero-copy .eyebrow{
+  font-family:"Courier New",Courier,ui-monospace,monospace;
+  font-size:clamp(10.5px,3vw,13px);font-weight:500;line-height:1.4;
+  letter-spacing:.015em;text-transform:lowercase;white-space:nowrap;
+  gap:8px;margin-bottom:20px
+ }
+ .hero-copy .eyebrow .signal{width:7px;height:7px;flex-basis:7px}
+ .hero-title{
+  font-size:clamp(49px,17.4vw,94px);font-weight:700;
+  line-height:1.02;letter-spacing:-.07em;margin:0 0 24px
+ }
+ .hero-title span{
+  display:flex;align-items:center;justify-content:flex-end;gap:16px;
+  margin-top:2px;font-size:.61em;font-weight:300;line-height:1.1;
+  letter-spacing:-.06em;white-space:nowrap
+ }
+ .hero-title span::before{
+  content:"";flex:1 1 auto;min-width:12px;max-width:38%;height:1px;
+  background:#537e99;margin-right:auto
+ }
+ .hero-copy h1{font-size:clamp(26px,7.5vw,36px);line-height:1.14;letter-spacing:-.043em}
+ .hero .standfirst{font-size:clamp(15px,4vw,17px);line-height:1.56;margin:13px 0 18px}
+ .hero-actions{margin-top:16px;gap:9px}
+ .hero-actions .button{min-height:44px;padding:10px 15px}
+}
+@media(max-width:300px){
+ .hero-copy .eyebrow{font-size:10px;white-space:normal}
+ .hero-title{font-size:46px}
+}
