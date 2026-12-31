@@ -4,48 +4,70 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="An investigative CRM performance case study by Sharmistha Palui. Explore 8,469 support tickets through operational, product and customer experience evidence.">
-<meta name="theme-color" content="#f4f1e9">
+<meta name="theme-color" content="#080c12">
 <title>Beyond the Call | Sharmistha Palui — CRM Operational Intelligence</title>
 <meta property="og:title" content="Beyond the Call — CRM Operational Intelligence">
 <meta property="og:description" content="An evidence-led investigation of 8,469 support tickets and the business decisions behind the numbers.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="assets/style.css?v=1">
+<link rel="stylesheet" href="assets/style.css?v=2">
 <script defer src="data/snapshot.js"></script>
-<script defer src="assets/app.js?v=1"></script>
+<script defer src="assets/app.js?v=2"></script>
 <link rel="stylesheet" href="assets/lab.css?v=1">
 <script defer src="data/advanced.js"></script>
-<script defer src="assets/lab.js"></script>
+<script defer src="assets/lab.js?v=2"></script>
+<link rel="stylesheet" href="assets/studio.css?v=2">
+<script defer src="assets/studio.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="nav-inner"><a class="brand" href="#top" aria-label="Beyond the Call home"><span class="brand-mark"><i></i><i></i><i></i></span><span>BEYOND <em>THE</em> CALL</span></a>
-  <nav aria-label="Main navigation"><a href="#investigation">Investigation</a><a href="#lab">Evidence lab</a><a href="#dashboard">Dashboard</a><a href="#recommendations">Action plan</a><a href="#method">Methodology</a></nav>
+  <a class="mobile-dashboard" href="#dashboard">Dashboard ↗</a><button class="mobile-menu" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button><nav id="main-nav" aria-label="Main navigation"><a href="#investigation">Investigation</a><a href="#lab">Evidence lab</a><a href="#dashboard">Dashboard</a><a href="#recommendations">Action plan</a><a href="#method">Methodology</a></nav>
   <a class="byline-nav" href="https://spalui92.github.io/spalui_resume/">Sharmistha Palui <span>↗</span></a></div>
   <div class="progress" id="progress"></div>
 </header>
 <main id="main">
 <section class="hero" id="top">
+ <div class="hero-disclaimer"><div class="wrap"><span class="disclaimer-dot" aria-hidden="true"></span> Simulated Kaggle dataset, built as a portfolio exercise. All findings describe that dataset, not a real support operation.</div></div>
  <div class="hero-inner">
   <div class="hero-copy">
    <p class="eyebrow"><span class="signal"></span> AN OPERATIONAL INTELLIGENCE CASE STUDY</p>
    <p class="hero-title">Beyond <span>the Call.</span></p>
    <h1>What if a resolved ticket <em>isn't</em> a resolved problem?</h1>
    <p class="standfirst">An investigation of 8,469 CRM support tickets: response coverage, service quality, customer experience and the decisions behind the numbers.</p>
-   <p class="dataset-disclaimer">Simulated Kaggle dataset, built as a portfolio exercise. All findings describe that dataset, not a real support operation.</p>
    <div class="hero-actions"><a class="button primary" href="#investigation">Read the investigation <span>↓</span></a><a class="button outline" href="#lab">Enter the evidence lab <span>↗</span></a></div>
   </div>
-  <div class="hero-evidence">
-   <div class="evidence-top"><span><i class="signal"></i> THE FIRST SIGNAL</span><span>RESPONSE COVERAGE</span></div>
-   <div class="big-number" id="hero-gap">1,396<span>.</span></div>
-   <p>urgent tickets without a recorded first response</p>
-   <div class="hero-denom"><b>33.13%</b><span>of 4,214 critical or high-priority tickets</span></div>
-   <div class="dot-grid" id="hero-dots" role="img" aria-label="Approximately 33 of every 100 urgent tickets had no recorded first response"></div>
-   <div class="legend"><span><i class="blue"></i> Missing record</span><span><i></i> Recorded response</span></div>
-   <p class="fine">A missing timestamp is not evidence of no contact. It is a reason to investigate.</p>
+  <div class="core-shell">
+   <div class="core-heading"><span>CASE VOLUME</span><button type="button" id="motion-toggle" aria-pressed="false">Pause motion ‖</button></div>
+   <div class="core-visual">
+    <canvas id="signal-core" role="img" aria-label="An aggregate visual model of 8,469 ticket records"></canvas>
+    <div class="core-reticle" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="core-readout" aria-live="polite"><span id="core-label">All ticket records</span><strong id="core-number">8,469</strong><span id="core-context">100% of the research snapshot</span></div>
+   </div>
+   <div class="core-controls" role="group" aria-label="Visualize ticket cohorts">
+    <button data-core="all" aria-pressed="true"><span>All tickets</span><b>8,469</b></button>
+    <button data-core="urgent" aria-pressed="false"><span>Critical + high</span><b>4,214</b></button>
+    <button data-core="gap" aria-pressed="false"><span>Missing response</span><b>1,396</b></button>
+   </div>
+   <p class="core-note">One point per record. Aggregate composition, not individual ticket histories.</p>
   </div>
  </div>
  <div class="hero-footer"><div><b>8,469</b><span>ticket records</span></div><div><b>42</b><span>products</span></div><div><b>4</b><span>support channels</span></div><div><b>17</b><span>original fields</span></div><p>Fixed research snapshot · Source appears synthetic or templated; provenance not independently confirmed.</p></div>
+ <div class="signal-wrap wrap">
+  <div class="hero-evidence">
+   <div class="signal-copy">
+    <div class="evidence-top"><span><i class="signal"></i> THE FIRST SIGNAL</span><span>RESPONSE COVERAGE</span></div>
+    <div class="big-number" id="hero-gap">1,396<span>.</span></div>
+    <p>urgent tickets without a recorded first response</p>
+   </div>
+   <div class="signal-visual">
+    <div class="hero-denom"><b>33.13%</b><span>of 4,214 critical or high-priority tickets</span></div>
+    <div class="dot-grid" id="hero-dots" role="img" aria-label="Approximately 33 of every 100 urgent tickets had no recorded first response"></div>
+    <div class="legend"><span><i class="blue"></i> Missing record</span><span><i></i> Recorded response</span></div>
+    <p class="fine">A missing timestamp is not evidence of no contact. It is a reason to investigate.</p>
+   </div>
+  </div>
+ </div>
 </section>
 
 <section class="intro wrap" id="investigation">
