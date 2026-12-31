@@ -179,3 +179,21 @@ h2{font-size:clamp(42px,5.7vw,87px);line-height:.99;max-width:900px}h2 em{font-s
  .core-visual{height:clamp(160px,calc(100svh - 400px),220px)}
  .hero-footer{padding-bottom:10px}
 }
+
+/* Desktop editorial rhythm: let each level of the hero copy breathe. */
+@media(min-width:761px){
+ .hero-copy .hero-title{margin-bottom:clamp(24px,4.3svh,32px)}
+ .hero-copy h1{line-height:1.12;letter-spacing:-.041em}
+ .hero .standfirst{margin:clamp(16px,2.6svh,20px) 0 0;line-height:1.5}
+ .hero-copy .hero-actions{margin-top:clamp(24px,3.8svh,28px)}
+ .nav-inner nav{--nav-gap:clamp(16px,2.2vw,32px);gap:var(--nav-gap)}
+ .nav-inner nav a{position:relative}
+ .nav-inner nav a+a::before{content:"";position:absolute;top:50%;left:calc(var(--nav-gap) / -2);width:1px;height:15px;background:#3b4c59;transform:translate(-50%,-50%);pointer-events:none}
+}
+/* Keep the same hierarchy compact on short laptop viewports and narrow desktops. */
+@media(min-width:761px) and (max-height:620px), (min-width:761px) and (max-width:1000px){
+ .hero-copy .hero-title{margin-bottom:18px}
+ .hero .standfirst{margin-top:12px;line-height:1.43}
+ .hero-copy .hero-actions{margin-top:18px}
+ .nav-inner nav{--nav-gap:16px}
+}
