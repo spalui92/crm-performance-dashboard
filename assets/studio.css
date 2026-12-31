@@ -140,7 +140,7 @@ h2{font-size:clamp(42px,5.7vw,87px);line-height:.99;max-width:900px}h2 em{font-s
 
 /* Mobile editorial direction: asymmetric two-line wordmark with a clear top inset. */
 @media(max-width:760px){
- .hero-inner{padding-top:60px;gap:25px}
+ .hero-inner{padding-top:44px;gap:25px}
  .hero-title{
   font-size:clamp(49px,17.4vw,94px);font-weight:700;
   line-height:1.02;letter-spacing:-.07em;margin:0 0 24px
