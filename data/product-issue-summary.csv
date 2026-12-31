@@ -1,0 +1,253 @@
+Product,Analyst-defined issue family,Ticket count
+Adobe Photoshop,Account access,11
+Adobe Photoshop,Data loss,10
+Adobe Photoshop,Hardware,14
+Adobe Photoshop,Network,6
+Adobe Photoshop,Software,13
+Adobe Photoshop,Unspecified,127
+Amazon Echo,Account access,11
+Amazon Echo,Data loss,18
+Amazon Echo,Hardware,12
+Amazon Echo,Network,17
+Amazon Echo,Software,18
+Amazon Echo,Unspecified,145
+Amazon Kindle,Account access,15
+Amazon Kindle,Data loss,15
+Amazon Kindle,Hardware,9
+Amazon Kindle,Network,17
+Amazon Kindle,Software,10
+Amazon Kindle,Unspecified,132
+Apple AirPods,Account access,9
+Apple AirPods,Data loss,10
+Apple AirPods,Hardware,7
+Apple AirPods,Network,16
+Apple AirPods,Software,17
+Apple AirPods,Unspecified,154
+Asus ROG,Account access,14
+Asus ROG,Data loss,7
+Asus ROG,Hardware,10
+Asus ROG,Network,7
+Asus ROG,Software,13
+Asus ROG,Unspecified,136
+Autodesk AutoCAD,Account access,13
+Autodesk AutoCAD,Data loss,9
+Autodesk AutoCAD,Hardware,10
+Autodesk AutoCAD,Network,11
+Autodesk AutoCAD,Software,12
+Autodesk AutoCAD,Unspecified,141
+Bose QuietComfort,Account access,15
+Bose QuietComfort,Data loss,7
+Bose QuietComfort,Hardware,7
+Bose QuietComfort,Network,12
+Bose QuietComfort,Software,11
+Bose QuietComfort,Unspecified,138
+Bose SoundLink Speaker,Account access,11
+Bose SoundLink Speaker,Data loss,14
+Bose SoundLink Speaker,Hardware,13
+Bose SoundLink Speaker,Network,11
+Bose SoundLink Speaker,Software,12
+Bose SoundLink Speaker,Unspecified,136
+Canon DSLR Camera,Account access,19
+Canon DSLR Camera,Data loss,8
+Canon DSLR Camera,Hardware,9
+Canon DSLR Camera,Network,16
+Canon DSLR Camera,Software,12
+Canon DSLR Camera,Unspecified,142
+Canon EOS,Account access,11
+Canon EOS,Data loss,6
+Canon EOS,Hardware,17
+Canon EOS,Network,21
+Canon EOS,Software,14
+Canon EOS,Unspecified,171
+Dell XPS,Account access,10
+Dell XPS,Data loss,10
+Dell XPS,Hardware,15
+Dell XPS,Network,11
+Dell XPS,Software,9
+Dell XPS,Unspecified,130
+Dyson Vacuum Cleaner,Account access,11
+Dyson Vacuum Cleaner,Data loss,13
+Dyson Vacuum Cleaner,Hardware,17
+Dyson Vacuum Cleaner,Network,9
+Dyson Vacuum Cleaner,Software,9
+Dyson Vacuum Cleaner,Unspecified,139
+Fitbit Charge,Account access,6
+Fitbit Charge,Data loss,15
+Fitbit Charge,Hardware,20
+Fitbit Charge,Network,11
+Fitbit Charge,Software,14
+Fitbit Charge,Unspecified,136
+Fitbit Versa Smartwatch,Account access,13
+Fitbit Versa Smartwatch,Data loss,11
+Fitbit Versa Smartwatch,Hardware,17
+Fitbit Versa Smartwatch,Network,5
+Fitbit Versa Smartwatch,Software,11
+Fitbit Versa Smartwatch,Unspecified,134
+Garmin Forerunner,Account access,16
+Garmin Forerunner,Data loss,12
+Garmin Forerunner,Hardware,15
+Garmin Forerunner,Network,18
+Garmin Forerunner,Software,18
+Garmin Forerunner,Unspecified,129
+GoPro Action Camera,Account access,14
+GoPro Action Camera,Data loss,15
+GoPro Action Camera,Hardware,14
+GoPro Action Camera,Network,10
+GoPro Action Camera,Software,6
+GoPro Action Camera,Unspecified,124
+GoPro Hero,Account access,17
+GoPro Hero,Data loss,13
+GoPro Hero,Hardware,15
+GoPro Hero,Network,12
+GoPro Hero,Software,17
+GoPro Hero,Unspecified,154
+Google Nest,Account access,13
+Google Nest,Data loss,10
+Google Nest,Hardware,10
+Google Nest,Network,15
+Google Nest,Software,10
+Google Nest,Unspecified,140
+Google Pixel,Account access,9
+Google Pixel,Data loss,17
+Google Pixel,Hardware,14
+Google Pixel,Network,14
+Google Pixel,Software,7
+Google Pixel,Unspecified,142
+HP Pavilion,Account access,15
+HP Pavilion,Data loss,6
+HP Pavilion,Hardware,13
+HP Pavilion,Network,9
+HP Pavilion,Software,11
+HP Pavilion,Unspecified,146
+LG OLED,Account access,11
+LG OLED,Data loss,10
+LG OLED,Hardware,13
+LG OLED,Network,16
+LG OLED,Software,17
+LG OLED,Unspecified,146
+LG Smart TV,Account access,18
+LG Smart TV,Data loss,10
+LG Smart TV,Hardware,10
+LG Smart TV,Network,17
+LG Smart TV,Software,15
+LG Smart TV,Unspecified,149
+LG Washing Machine,Account access,10
+LG Washing Machine,Data loss,11
+LG Washing Machine,Hardware,14
+LG Washing Machine,Network,12
+LG Washing Machine,Software,9
+LG Washing Machine,Unspecified,152
+Lenovo ThinkPad,Account access,9
+Lenovo ThinkPad,Data loss,15
+Lenovo ThinkPad,Hardware,16
+Lenovo ThinkPad,Network,11
+Lenovo ThinkPad,Software,12
+Lenovo ThinkPad,Unspecified,120
+MacBook Pro,Account access,11
+MacBook Pro,Data loss,8
+MacBook Pro,Hardware,12
+MacBook Pro,Network,14
+MacBook Pro,Software,9
+MacBook Pro,Unspecified,132
+Microsoft Office,Account access,10
+Microsoft Office,Data loss,15
+Microsoft Office,Hardware,13
+Microsoft Office,Network,10
+Microsoft Office,Software,14
+Microsoft Office,Unspecified,138
+Microsoft Surface,Account access,14
+Microsoft Surface,Data loss,10
+Microsoft Surface,Hardware,8
+Microsoft Surface,Network,14
+Microsoft Surface,Software,8
+Microsoft Surface,Unspecified,136
+Microsoft Xbox Controller,Account access,19
+Microsoft Xbox Controller,Data loss,13
+Microsoft Xbox Controller,Hardware,10
+Microsoft Xbox Controller,Network,10
+Microsoft Xbox Controller,Software,10
+Microsoft Xbox Controller,Unspecified,134
+Nest Thermostat,Account access,14
+Nest Thermostat,Data loss,12
+Nest Thermostat,Hardware,20
+Nest Thermostat,Network,13
+Nest Thermostat,Software,9
+Nest Thermostat,Unspecified,157
+Nikon D,Account access,17
+Nikon D,Data loss,12
+Nikon D,Hardware,8
+Nikon D,Network,13
+Nikon D,Software,10
+Nikon D,Unspecified,144
+Nintendo Switch,Account access,14
+Nintendo Switch,Data loss,8
+Nintendo Switch,Hardware,8
+Nintendo Switch,Network,10
+Nintendo Switch,Software,12
+Nintendo Switch,Unspecified,126
+Nintendo Switch Pro Controller,Account access,9
+Nintendo Switch Pro Controller,Data loss,8
+Nintendo Switch Pro Controller,Hardware,12
+Nintendo Switch Pro Controller,Network,11
+Nintendo Switch Pro Controller,Software,15
+Nintendo Switch Pro Controller,Unspecified,148
+Philips Hue Lights,Account access,10
+Philips Hue Lights,Data loss,12
+Philips Hue Lights,Hardware,16
+Philips Hue Lights,Network,15
+Philips Hue Lights,Software,16
+Philips Hue Lights,Unspecified,152
+PlayStation,Account access,8
+PlayStation,Data loss,10
+PlayStation,Hardware,13
+PlayStation,Network,15
+PlayStation,Software,11
+PlayStation,Unspecified,135
+Roomba Robot Vacuum,Account access,21
+Roomba Robot Vacuum,Data loss,14
+Roomba Robot Vacuum,Hardware,11
+Roomba Robot Vacuum,Network,16
+Roomba Robot Vacuum,Software,9
+Roomba Robot Vacuum,Unspecified,145
+Samsung Galaxy,Account access,8
+Samsung Galaxy,Data loss,9
+Samsung Galaxy,Hardware,14
+Samsung Galaxy,Network,12
+Samsung Galaxy,Software,13
+Samsung Galaxy,Unspecified,138
+Samsung Soundbar,Account access,14
+Samsung Soundbar,Data loss,12
+Samsung Soundbar,Hardware,7
+Samsung Soundbar,Network,12
+Samsung Soundbar,Software,17
+Samsung Soundbar,Unspecified,126
+Sony 4K HDR TV,Account access,15
+Sony 4K HDR TV,Data loss,7
+Sony 4K HDR TV,Hardware,18
+Sony 4K HDR TV,Network,17
+Sony 4K HDR TV,Software,15
+Sony 4K HDR TV,Unspecified,138
+Sony PlayStation,Account access,6
+Sony PlayStation,Data loss,10
+Sony PlayStation,Hardware,10
+Sony PlayStation,Network,11
+Sony PlayStation,Software,16
+Sony PlayStation,Unspecified,149
+Sony Xperia,Account access,19
+Sony Xperia,Data loss,17
+Sony Xperia,Hardware,16
+Sony Xperia,Network,18
+Sony Xperia,Software,16
+Sony Xperia,Unspecified,131
+Xbox,Account access,8
+Xbox,Data loss,9
+Xbox,Hardware,10
+Xbox,Network,12
+Xbox,Software,17
+Xbox,Unspecified,131
+iPhone,Account access,11
+iPhone,Data loss,16
+iPhone,Hardware,13
+iPhone,Network,15
+iPhone,Software,12
+iPhone,Unspecified,145

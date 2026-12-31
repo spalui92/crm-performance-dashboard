@@ -1,1 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An investigative CRM performance case study by Sharmistha Palui. Explore 8,469 support tickets through operational, product and customer experience evidence.">
+<meta name="theme-color" content="#f4f1e9">
+<title>Beyond the Call | Sharmistha Palui — CRM Operational Intelligence</title>
+<meta property="og:title" content="Beyond the Call — CRM Operational Intelligence">
+<meta property="og:description" content="An evidence-led investigation of 8,469 support tickets and the business decisions behind the numbers.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/style.css?v=1">
+<script defer src="data/snapshot.js"></script>
+<script defer src="assets/app.js?v=1"></script>
+<link rel="stylesheet" href="assets/lab.css?v=1">
+<script defer src="data/advanced.js"></script>
+<script defer src="assets/lab.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="nav-inner"><a class="brand" href="#top" aria-label="Beyond the Call home"><span class="brand-mark"><i></i><i></i><i></i></span><span>BEYOND <em>THE</em> CALL</span></a>
+  <nav aria-label="Main navigation"><a href="#investigation">Investigation</a><a href="#lab">Evidence lab</a><a href="#dashboard">Dashboard</a><a href="#recommendations">Action plan</a><a href="#method">Methodology</a></nav>
+  <a class="byline-nav" href="https://spalui92.github.io/spalui_resume/">Sharmistha Palui <span>↗</span></a></div>
+  <div class="progress" id="progress"></div>
+</header>
+<main id="main">
+<section class="hero" id="top">
+ <div class="hero-inner">
+  <div class="hero-copy">
+   <p class="eyebrow"><span class="signal"></span> AN OPERATIONAL INTELLIGENCE CASE STUDY</p>
+   <p class="hero-title">Beyond <span>the Call.</span></p>
+   <h1>What if a resolved ticket <em>isn't</em> a resolved problem?</h1>
+   <p class="standfirst">An investigation of 8,469 CRM support tickets: response coverage, service quality, customer experience and the decisions behind the numbers.</p>
+   <p class="dataset-disclaimer">Simulated Kaggle dataset, built as a portfolio exercise. All findings describe that dataset, not a real support operation.</p>
+   <div class="hero-actions"><a class="button primary" href="#investigation">Read the investigation <span>↓</span></a><a class="button outline" href="#lab">Enter the evidence lab <span>↗</span></a></div>
+  </div>
+  <div class="hero-evidence">
+   <div class="evidence-top"><span><i class="signal"></i> THE FIRST SIGNAL</span><span>RESPONSE COVERAGE</span></div>
+   <div class="big-number" id="hero-gap">1,396<span>.</span></div>
+   <p>urgent tickets without a recorded first response</p>
+   <div class="hero-denom"><b>33.13%</b><span>of 4,214 critical or high-priority tickets</span></div>
+   <div class="dot-grid" id="hero-dots" role="img" aria-label="Approximately 33 of every 100 urgent tickets had no recorded first response"></div>
+   <div class="legend"><span><i class="blue"></i> Missing record</span><span><i></i> Recorded response</span></div>
+   <p class="fine">A missing timestamp is not evidence of no contact. It is a reason to investigate.</p>
+  </div>
+ </div>
+ <div class="hero-footer"><div><b>8,469</b><span>ticket records</span></div><div><b>42</b><span>products</span></div><div><b>4</b><span>support channels</span></div><div><b>17</b><span>original fields</span></div><p>Fixed research snapshot · Source appears synthetic or templated; provenance not independently confirmed.</p></div>
+</section>
 
+<section class="intro wrap" id="investigation">
+ <div class="section-tag">THE INVESTIGATION</div>
+ <div class="intro-grid"><h2>The investigation begins <em>where the dashboard ends.</em></h2><div><p class="lead">The numbers can tell us which tickets are closed. They cannot, on their own, tell us whether the customer's problem was solved.</p><p>That distinction shapes this case study. Instead of beginning with a scorecard, we ask what the underlying data can support, what it cannot, and where the evidence changes the next business decision.</p></div></div>
+ <div class="chapter-links"><a href="#chapter-1">01 / Integrity</a><a href="#chapter-2">02 / Service</a><a href="#chapter-3">03 / Channels</a><a href="#chapter-4">04 / Products</a><a href="#chapter-5">05 / Voice of customer</a></div>
+</section>
+
+<section class="story wrap" aria-label="Interactive investigation">
+ <div class="story-text">
+  <article class="story-step" id="chapter-1" data-scene="0"><div class="section-tag"><span>01</span> DATA INTEGRITY</div><h3>The first problem was in the data itself.</h3><p>Before a performance metric could be trusted, every ticket needed to survive an eligibility check. <strong>1,365 of 2,769 closed records</strong> have a resolution timestamp earlier than their first response timestamp.</p><p>Keeping those rows in the duration average would produce a misleading measure. They remain in the workload totals, but are excluded from elapsed-time analysis. Only 1,404 paired records are eligible.</p><aside><strong>Decision:</strong> Repair event capture before promising SLA reporting. Ticket creation and agent ownership fields are absent.</aside><p class="source-ref">Evidence: Sheets data-quality log DQ-001, DQ-005–007; Excel 06_KPI_Framework, 11_Validation_Log.</p></article>
+  <article class="story-step" id="chapter-2" data-scene="1"><div class="section-tag"><span>02</span> SERVICE PERFORMANCE</div><h3>Closure is not the same thing as satisfaction.</h3><p>Only <strong>2,769 of 8,469 tickets</strong> are closed. Among those with recorded ratings, negative feedback (1–2 stars) slightly exceeds positive feedback (4–5 stars).</p><p>The average rating is 2.99 out of 5. But every recorded rating belongs to a closed ticket, so a whole population of unresolved cases is invisible to this measure. Speed is not a substitute for quality: eligible duration and CSAT have a near-zero linear correlation.</p><aside><strong>Decision:</strong> Review authentic closure outcomes and feedback coverage. Do not optimise closure counts alone.</aside><p class="source-ref">Evidence: Sheets F-017–020; Excel KPI-002/007/008/031/052, OPS-10.</p></article>
+  <article class="story-step" id="chapter-3" data-scene="2"><div class="section-tag"><span>03</span> CHANNEL OPERATIONS</div><h3>Four channels. Three very different warning signs.</h3><p>Phone has 736 missing recorded responses. Email has 365 urgent tickets without a recorded response. Social media has 727 urgent unresolved tickets. Chat, meanwhile, has the highest mean recorded CSAT: about 3.08/5.</p><p>These are different signals, not a universal channel ranking. Channel volume is broadly balanced. Without staffing, assignment history and actual queue age, shifting headcount on the basis of these counts alone would be premature.</p><aside><strong>Decision:</strong> Audit phone recording, urgent email routing and social ownership separately; pilot resource changes after validating the bottleneck.</aside><p class="source-ref">Evidence: Sheets F-008, F-014, F-019; Excel 08_Deep_Dive, OPS-04–08.</p></article>
+  <article class="story-step" id="chapter-4" data-scene="3"><div class="section-tag"><span>04</span> PRODUCT DIAGNOSTICS</div><h3>What is bringing customers back to support?</h3><p>There are 42 products in the snapshot. Canon EOS generates the largest recorded workload (240 tickets), while Lenovo ThinkPad has a high urgent unresolved share (71 of 91 urgent tickets).</p><p>The five highest-volume products account for only 13.40% of all tickets. That is not a classic Pareto concentration; it points towards distributed demand, with specific product and issue combinations worth investigating.</p><aside><strong>Decision:</strong> Use counts to prioritise workload investigations, not to declare a product defective. Installed-base and sales denominators are missing.</aside><p class="source-ref">Evidence: Sheets F-011; Excel 06_KPI_Framework KPI-039–048; 08_Deep_Dive PRD-01–04.</p></article>
+  <article class="story-step" id="chapter-5" data-scene="4"><div class="section-tag"><span>05</span> VOICE OF THE CUSTOMER</div><h3>The subject line only tells part of the story.</h3><p>We mapped the descriptions using one primary opening-pattern class and a separate contextual phrase class. 5,868 openings were generic; 2,601 were more specific. Among those specific openings, 2,381 fell outside the analyst-defined expected subject mapping.</p><p>Prior troubleshooting, update context and prior unsuccessful support mentions provide exploratory leads, not evidence of actual repeat contact or product failure. The repeated literal product placeholder in every description makes the source's apparent synthetic nature especially important.</p><aside><strong>Decision:</strong> Validate the taxonomy against authentic case samples before changing automated routing, support content or product policy.</aside><p class="source-ref">Evidence: Excel 04_Classification_Derived, 09_VoC_Mapping, VOC-01–07.</p></article>
+ </div>
+
+</section>
+
+<section class="lab" id="lab" aria-labelledby="lab-title">
+  <div class="wrap">
+    <div class="section-tag">THE EVIDENCE LAB</div>
+    <div class="lab-intro"><div><h2 id="lab-title">Don't take our word <em>for it.</em></h2><p>Four hypotheses. Nine additional views. Explore the evidence, challenge the interpretation and choose a defensible operational decision.</p></div><div class="lab-progress"><strong id="lab-progress-text">0 of 4 decisions reviewed</strong><div class="lab-progress-track"><i id="lab-progress-fill"></i></div><span>Test the evidence, not your score.</span></div></div>
+    <div class="lab-shell">
+      <div class="lab-tabs" role="group" aria-label="Investigative questions">
+        <button type="button" class="lab-tab active" data-lab="time" aria-pressed="true"><small>01 / TIME</small><strong>What hides behind the mean?</strong></button>
+        <button type="button" class="lab-tab" data-lab="quality" aria-pressed="false"><small>02 / CUSTOMER</small><strong>Does faster mean better?</strong></button>
+        <button type="button" class="lab-tab" data-lab="product" aria-pressed="false"><small>03 / PRODUCT</small><strong>Is demand concentrated?</strong></button>
+        <button type="button" class="lab-tab" data-lab="integrity" aria-pressed="false"><small>04 / DATA</small><strong>Can we trust the clock?</strong></button>
+      </div>
+      <div class="lab-control"><div><label for="lab-scope">Evidence cohort</label><select id="lab-scope"><option value="All">All channels</option><option>Chat</option><option>Email</option><option>Phone</option><option>Social media</option></select></div><p id="lab-scope-note" aria-live="polite">This lens is independent of the command centre filters.</p></div>
+      <article id="lab-time" class="lab-panel" data-panel="time">
+        <div class="lab-question"><div><h3>One average hides an entire distribution.</h3><p>Duration is resolution timestamp minus first-response timestamp; only nonnegative paired events are eligible.</p></div><span class="lab-stat"><strong id="time-n">1,404</strong> valid pairs</span></div>
+        <div class="lab-metrics"><div><small>Mean</small><strong id="time-mean">—</strong></div><div><small>Median</small><strong id="time-median">—</strong></div><div><small>Middle 50%</small><strong id="time-iqr">—</strong></div><div><small>Tukey outliers</small><strong id="time-outliers">—</strong></div></div>
+        <div class="lab-chart-grid"><section class="lab-chart"><h4>Distribution of elapsed hours</h4><p>Histogram · 2-hour bins · counts, not averages</p><canvas id="histogram" role="img" aria-label="Duration histogram"></canvas><div class="lab-detail" id="hist-detail"></div></section><section class="lab-chart"><h4>How much falls below a threshold?</h4><p>Ogive · cumulative share of eligible records</p><canvas id="ogive" role="img" aria-label="Cumulative frequency of duration"></canvas><label class="lab-slider" for="duration-threshold">Explore threshold <strong id="duration-threshold-label">8 h</strong></label><input type="range" id="duration-threshold" min="0" max="24" step="1" value="8"><div class="lab-detail" id="cdf-detail" role="status"></div></section></div>
+        <section class="lab-chart wide"><h4>Compare the spread, not just the mean</h4><p>Box-and-whisker plot · Q1, median, Q3 and Tukey whiskers for each channel · open the data table for exact values</p><canvas id="boxplot" role="img" aria-label="Duration quartiles by support channel"></canvas><details class="lab-table-detail"><summary>View exact distribution statistics</summary><div id="box-table"></div></details></section>
+        <div class="lab-interpret"><b>Interpretation</b><p id="time-interpret"></p><b>Decision implication</b><p>Review the longer eligible intervals separately. A threshold slider is a descriptive sensitivity test, not an SLA target or first-response wait time.</p></div>
+        <div class="lab-challenge" data-challenge="time"><h4>You are the duty manager. Which metric should drive the first diagnostic?</h4><div class="lab-answers"><button data-answer="a">Mean alone</button><button data-answer="b">Median, spread and eligible counts</button><button data-answer="c">SLA breach rate</button></div><p class="lab-feedback" role="status" hidden></p></div>
+      </article>
+      <article id="lab-quality" class="lab-panel" data-panel="quality" hidden>
+        <div class="lab-question"><div><h3>Can elapsed time explain satisfaction?</h3><p>A rating is not an outcome for every ticket. This is an association test on the eligible paired records.</p></div><span class="lab-stat"><strong id="quality-r">—</strong> Pearson r</span></div>
+        <div class="lab-chart-grid"><section class="lab-chart"><h4>Duration × rating density</h4><p>Bubble area scales with aggregated count · one cell per rating and 2-hour band</p><div id="density-grid" class="density-grid"></div><div id="density-detail" class="lab-detail" role="status">Select a cell to examine its denominator.</div></section><section class="lab-chart"><h4>Duration by satisfaction rating</h4><p>Median elapsed hours; bars represent Q1 to Q3, not confidence intervals</p><canvas id="rating-box" role="img" aria-label="Duration spread by satisfaction rating"></canvas><div class="lab-detail" id="rating-detail"></div></section></div>
+        <div class="lab-interpret"><b>Interpretation</b><p id="quality-interpret"></p><b>Decision implication</b><p>Audit closure quality and response content before incentivising speed. Ratings are ordinal and observed only on closed tickets; this association cannot establish causality.</p></div>
+        <div class="lab-challenge" data-challenge="quality"><h4>How would you act on this evidence?</h4><div class="lab-answers"><button data-answer="a">Assume faster resolution improves CSAT</button><button data-answer="b">Test closure quality and rating coverage</button><button data-answer="c">Ignore dissatisfied customers</button></div><p class="lab-feedback" role="status" hidden></p></div>
+      </article>
+      <article id="lab-product" class="lab-panel" data-panel="product" hidden>
+        <div class="lab-question"><div><h3>Does the 80/20 rule apply here?</h3><p>Rank 42 products by support workload; the cumulative curve tests concentration rather than presuming it.</p></div><span class="lab-stat"><strong id="product-share">—</strong> selected top share</span></div>
+        <div class="lab-chart-grid"><section class="lab-chart"><h4>Cumulative product concentration</h4><p>Pareto-style curve · share of the entire 8,469-ticket snapshot</p><canvas id="pareto" role="img" aria-label="Cumulative product workload by rank"></canvas><label class="lab-slider" for="product-rank">Top products <strong id="product-rank-label">5</strong></label><input type="range" id="product-rank" min="1" max="42" step="1" value="5"><div class="lab-detail" id="product-rank-detail" role="status"></div></section><section class="lab-chart"><h4>Product workload landscape</h4><p>Treemap · tile area is proportional to ticket count · select a product</p><div class="lab-treemap" id="product-tiles"></div><div id="tile-detail" class="lab-detail" role="status">Select any product for evidence.</div><a href="#product-explorer" id="tile-explore" class="lab-link">Open product investigation in command centre ↗</a></section></div>
+        <div class="lab-interpret"><b>Interpretation</b><p id="product-interpret"></p><b>Decision implication</b><p>Prioritise representative case reviews, not a blanket defect declaration. Installed-base, sales and repeat-contact identifiers are absent.</p></div>
+        <div class="lab-challenge" data-challenge="product"><h4>Where should the product lead start?</h4><div class="lab-answers"><button data-answer="a">Declare the biggest product defective</button><button data-answer="b">Inspect workload and issue patterns</button><button data-answer="c">Assume the top 20% explain 80%</button></div><p class="lab-feedback" role="status" hidden></p></div>
+      </article>
+      <article id="lab-integrity" class="lab-panel" data-panel="integrity" hidden>
+        <div class="lab-question"><div><h3>What do the timestamps actually permit?</h3><p>The source has no ticket creation date. A three-day cluster of recorded first-response events is not a demand time series.</p></div><span class="lab-stat"><strong id="date-concentration">—</strong> on peak day</span></div>
+        <div class="lab-chart-grid"><section class="lab-chart"><h4>Recorded event-date concentration</h4><p>Line chart · daily counts of recorded first responses · not ticket arrivals</p><canvas id="event-line" role="img" aria-label="Recorded first-response event date counts"></canvas><div id="date-detail" class="lab-detail"></div></section><section class="lab-chart"><h4>Eligibility cascade</h4><p>Reconciles the selected cohort, missing timestamps, reversed pairs and valid durations.</p><div id="eligibility-ladder" class="eligibility-ladder"></div><div id="eligibility-detail" class="lab-detail"></div></section></div>
+        <div class="lab-interpret"><b>Interpretation</b><p id="integrity-interpret"></p><b>Decision implication</b><p>Establish genuine event capture and a trustworthy reporting period before forecasting volumes, response waits or SLA compliance.</p></div>
+        <div class="lab-challenge" data-challenge="integrity"><h4>Which conclusion is defensible?</h4><div class="lab-answers"><button data-answer="a">Demand surged on the peak date</button><button data-answer="b">Recorded events are concentrated; verify capture</button><button data-answer="c">Reversed pairs should be swapped</button></div><p class="lab-feedback" role="status" hidden></p></div>
+      </article>
+      <div class="lab-foot"><a href="documentation/advanced-analysis.md">Reproduce the advanced analyses ↗</a><span>Fixed research snapshot · anonymous aggregate evidence</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="dashboard" id="dashboard">
+ <div class="wrap">
+ <div class="section-tag">THE COMMAND CENTRE</div>
+ <div class="dash-heading"><div><h2>Follow the <em>evidence.</em></h2><p>Explore the same reconciled metrics across channel, priority, ticket type and status.</p></div><a class="button dark-outline" href="data/channel-priority-type-status.csv" download>Download full CSV <span>↓</span></a></div>
+ <div class="dashboard-shell">
+  <div class="filterbar" id="filters"><div class="filter-lead"><span class="signal"></span> <strong>SELECTED COHORT</strong><span id="cohort-label">All 8,469 tickets</span></div><div id="filter-controls"></div><button type="button" class="reset" id="reset">Reset filters ↺</button></div>
+  <div class="selection-line"><p id="selection-note" role="status">Showing the full snapshot.</p><button class="text-button" id="download-cohort" type="button">Export selected cohort ↓</button></div>
+  <div id="kpis" class="kpi-grid" aria-live="polite"></div>
+  <div class="dash-grid">
+   <section class="chart-card overview-card"><h3>Where do tickets stand?</h3><p>Lifecycle share in the selected cohort</p><div id="lifecycle-donut"></div></section>
+   <section class="chart-card matrix-card"><h3>Response-record gaps by channel and priority</h3><p>Missing first-response timestamp / selected tickets per cell. Select any eligible cell to drill down.</p><div id="response-matrix"></div><div class="matrix-legend"><span>Lower missing share</span><i></i><span>Higher missing share</span></div></section>
+   <section class="chart-card"><h3>Ticket status by channel</h3><p>Closed, open and pending · ticket counts</p><div id="status-chart"></div></section>
+   <section class="chart-card"><h3>Urgent response gaps</h3><p>Critical/high tickets missing response record · counts</p><div id="urgent-chart"></div></section>
+   <section class="chart-card"><h3>Recorded satisfaction by channel</h3><p>Ratings 1–2, 3, 4–5 · rated tickets only</p><div id="rating-chart"></div></section>
+   <section class="chart-card"><h3>Most represented products</h3><p>Top ten by selected ticket count · not defect rates</p><div id="product-chart"></div></section>
+   <section class="chart-card"><h3>Issue families</h3><p>Analyst-defined opening patterns, including unspecified</p><div id="issue-chart"></div></section>
+   <section class="chart-card"><h3>Context signals</h3><p>One independent context phrase class per ticket</p><div id="context-chart"></div></section>
+   <section class="chart-card"><h3>Urgent unresolved by channel</h3><p>Critical/high · open or pending</p><div id="escalation-chart"></div></section>
+   <section class="chart-card"><h3>Mean post-response duration</h3><p>Hours by channel · eligible paired timestamps only</p><div id="duration-chart"></div></section>
+  </div>
+  <section class="product-explorer" id="product-explorer">
+   <div class="product-head"><div><span class="chart-kicker">PRODUCT INVESTIGATION / FULL SNAPSHOT</span><h3>Look beneath the product name.</h3><p>Choose a product to inspect its primary issue mix and urgent workload. This separate full-snapshot explorer is independent of the cohort filters above.</p></div><label class="filter">Product<select id="product-select" aria-label="Product to investigate"></select></label></div>
+   <div class="product-content"><div id="product-kpis" class="product-kpis" aria-live="polite"></div><div><h4>Primary issue patterns</h4><div id="product-detail-chart" aria-live="polite"></div></div></div>
+   <p class="small-note">These are associations in templated descriptions, not verified product defects or repeated incidents. Compare against sales, installed base and genuine case evidence before intervening.</p>
+  </section>
+  <div class="data-caution"><b>Read the numbers responsibly.</b> Recorded response is coverage, not speed. Duration is valid post-response elapsed time, not AHT or total resolution time. Pending is not proof of agent delay. Ratings describe only eligible rated tickets. Agent-level performance and SLA compliance are unavailable.</div>
+ </div>
+ </div>
+</section>
+<section class="recommendations wrap" id="recommendations">
+ <div class="section-tag">FROM INSIGHT TO INTERVENTION</div>
+ <div class="intro-grid"><h2>If this were my <em>operations desk.</em></h2><p class="lead">The objective is not to close more tickets at any cost. It is to make the next intervention evidence-led, accountable and measurable.</p></div>
+ <div class="action-grid">
+  <article><span class="action-no">P1 / STABILISE</span><h3>Own the urgent exceptions</h3><p>Verify contact history, separate open from customer-dependent pending cases, assign a named owner and next action.</p><dl><dt>Accountable team</dt><dd>Duty manager / channel leads</dd><dt>Measure</dt><dd>Urgent missing-response and unresolved rates; confirmed ownership</dd></dl></article>
+  <article><span class="action-no">P1 / MEASURE</span><h3>Make the timestamps trustworthy</h3><p>Reconcile reversed pairs. Capture creation, response, closure and assignment events; agree SLA definitions before measuring breaches.</p><dl><dt>Accountable team</dt><dd>CRM administrator / analytics</dd><dt>Measure</dt><dd>Chronology errors and valid event coverage</dd></dl></article>
+  <article><span class="action-no">P2 / IMPROVE</span><h3>Pilot the right intervention</h3><p>Audit comparable email cases, test verified knowledge-base and routing changes, and review product issue signals with product teams.</p><dl><dt>Accountable team</dt><dd>QA / CX / product / knowledge leads</dd><dt>Measure</dt><dd>Rated CSAT with sample size; verified outcomes; taxonomy agreement</dd></dl></article>
+ </div>
+
+</section>
+<section class="method" id="method">
+ <div class="wrap">
+ <div class="section-tag">BEHIND THE INVESTIGATION</div>
+ <div class="intro-grid"><h2>Two workbooks.<br><em>One analytical truth.</em></h2><p class="lead">Google Sheets documented the investigative exploration. Excel turned the questions into repeatable calculations and a native dashboard. Python independently recomputed the eight published KPIs.</p></div>
+ <div class="architecture" aria-label="Data architecture">
+  <div><strong>Private source</strong><span>Excel · 8,469 records</span></div>
+  <div><strong>Calculation layer</strong><span>Python · 8/8 KPI checks</span></div>
+  <div><strong>Public data model</strong><span>240 anonymous aggregate groups</span></div>
+  <div><strong>Decision interface</strong><span>JavaScript · interactive cohort analysis</span></div>
+ </div>
+ <ol class="audit-path">
+  <li><b>O1–O2</b><div><h3>Source and EDA</h3><p>Ticket-level grain, 17 source fields, unique key checks, profiling and quality log. Original draft observations preserved in the research archive.</p></div><span>Google Sheets · Excel 02–03</span></li>
+  <li><b>O3</b><div><h3>Classification & derived variables</h3><p>One opening code and one independent contextual code per record; lifecycle, priority, response and timestamp eligibility rules.</p></div><span>Excel 04 & 09</span></li>
+  <li><b>O4–O6</b><div><h3>Calculation & KPI engineering</h3><p>Formula-based descriptive statistics, scorecard definitions and nine formula-backed pivot-style business summaries.</p></div><span>Excel 05–07</span></li>
+  <li><b>O7–O9</b><div><h3>Diagnostic interpretation</h3><p>Product, channel, customer voice and service findings reconciled against the snapshot; proposed interventions with decision gates.</p></div><span>Excel 08–10</span></li>
+  <li><b>O10</b><div><h3>Executive delivery & validation</h3><p>Native Excel dashboard, eight scorecard KPIs, four filters and validation log. Public web dashboard uses anonymous aggregates with identical metric definitions.</p></div><span>Excel 01 & 11 · Python · JS</span></li>
+ </ol>
+ <div class="resources"><div class="resource-summary"><h3>Reproduce the numbers</h3><p id="validation-text">Trace the analysis from preliminary data profiling to Excel formulas and validation of all eight KPIs. Public workbooks retain the methodology while excluding customer identifiers and ticket narratives.</p></div><div class="resource-downloads"><a href="https://docs.google.com/spreadsheets/d/1wI93dTsc_IzfoB6TGBDylQhCZPVLXR2LxWgsGR_3Ngc/edit" target="_blank" rel="noopener noreferrer">Preliminary data analysis (Google Sheets) <span>↗</span></a><a href="https://docs.google.com/spreadsheets/d/1zOydJqWEkhSk38_76lbXW2WWUq7S4zu0ZDkOe4phvqI/export?format=xlsx">Excel dashboard &amp; analysis workbook <span>↓</span></a><a href="data/product-issue-summary.csv" download>Product × issue CSV <span>↓</span></a></div></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><div><a class="brand" href="#top"><span class="brand-mark"><i></i><i></i><i></i></span> BEYOND THE CALL</a><p>CRM operational intelligence case study by Sharmistha Palui.</p></div><div><a href="https://spalui92.github.io/spalui_resume/">Interactive résumé ↗</a><a href="https://spalui92.github.io/tramline-tales-decoded/">Tramline Tales, Decoded ↗</a><a href="#top">Back to top ↑</a></div></div></footer>
+<noscript><p class="noscript">JavaScript is required for the interactive dashboard. Download the aggregate CSV to explore the validated data in Excel.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,241 @@
+Channel,Priority,Ticket type,Status,Tickets,Recorded first response,Urgent missing response,Urgent unresolved,Rated,Rating sum,Positive ratings,Negative ratings,Valid duration count,Valid duration sum seconds
+Chat,Critical,Billing inquiry,Closed,37,37,0,0,37,116,16,14,20,388620
+Chat,Critical,Billing inquiry,Open,34,0,34,34,0,0,0,0,0,0
+Chat,Critical,Billing inquiry,Pending Customer Response,32,32,0,32,0,0,0,0,0,0
+Chat,Critical,Cancellation request,Closed,28,28,0,0,28,75,10,13,11,357840
+Chat,Critical,Cancellation request,Open,30,0,30,30,0,0,0,0,0,0
+Chat,Critical,Cancellation request,Pending Customer Response,31,31,0,31,0,0,0,0,0,0
+Chat,Critical,Product inquiry,Closed,29,29,0,0,29,94,13,11,15,341580
+Chat,Critical,Product inquiry,Open,26,0,26,26,0,0,0,0,0,0
+Chat,Critical,Product inquiry,Pending Customer Response,30,30,0,30,0,0,0,0,0,0
+Chat,Critical,Refund request,Closed,32,32,0,0,32,92,13,14,17,346980
+Chat,Critical,Refund request,Open,38,0,38,38,0,0,0,0,0,0
+Chat,Critical,Refund request,Pending Customer Response,28,28,0,28,0,0,0,0,0,0
+Chat,Critical,Technical issue,Closed,39,39,0,0,39,139,24,9,23,452220
+Chat,Critical,Technical issue,Open,46,0,46,46,0,0,0,0,0,0
+Chat,Critical,Technical issue,Pending Customer Response,44,44,0,44,0,0,0,0,0,0
+Chat,High,Billing inquiry,Closed,37,37,0,0,37,127,20,11,19,570720
+Chat,High,Billing inquiry,Open,24,0,24,24,0,0,0,0,0,0
+Chat,High,Billing inquiry,Pending Customer Response,27,27,0,27,0,0,0,0,0,0
+Chat,High,Cancellation request,Closed,41,41,0,0,41,119,17,18,23,745800
+Chat,High,Cancellation request,Open,37,0,37,37,0,0,0,0,0,0
+Chat,High,Cancellation request,Pending Customer Response,31,31,0,31,0,0,0,0,0,0
+Chat,High,Product inquiry,Closed,30,30,0,0,30,87,13,13,13,387600
+Chat,High,Product inquiry,Open,35,0,35,35,0,0,0,0,0,0
+Chat,High,Product inquiry,Pending Customer Response,38,38,0,38,0,0,0,0,0,0
+Chat,High,Refund request,Closed,41,41,0,0,41,129,15,11,22,900540
+Chat,High,Refund request,Open,35,0,35,35,0,0,0,0,0,0
+Chat,High,Refund request,Pending Customer Response,36,36,0,36,0,0,0,0,0,0
+Chat,High,Technical issue,Closed,40,40,0,0,40,116,12,16,24,663120
+Chat,High,Technical issue,Open,30,0,30,30,0,0,0,0,0,0
+Chat,High,Technical issue,Pending Customer Response,35,35,0,35,0,0,0,0,0,0
+Chat,Low,Billing inquiry,Closed,35,35,0,0,35,108,14,11,25,563700
+Chat,Low,Billing inquiry,Open,34,0,0,0,0,0,0,0,0,0
+Chat,Low,Billing inquiry,Pending Customer Response,30,30,0,0,0,0,0,0,0,0
+Chat,Low,Cancellation request,Closed,25,25,0,0,25,89,13,6,17,452940
+Chat,Low,Cancellation request,Open,37,0,0,0,0,0,0,0,0,0
+Chat,Low,Cancellation request,Pending Customer Response,37,37,0,0,0,0,0,0,0,0
+Chat,Low,Product inquiry,Closed,28,28,0,0,28,86,11,9,15,463920
+Chat,Low,Product inquiry,Open,33,0,0,0,0,0,0,0,0,0
+Chat,Low,Product inquiry,Pending Customer Response,31,31,0,0,0,0,0,0,0,0
+Chat,Low,Refund request,Closed,36,36,0,0,36,112,17,14,19,606120
+Chat,Low,Refund request,Open,27,0,0,0,0,0,0,0,0,0
+Chat,Low,Refund request,Pending Customer Response,45,45,0,0,0,0,0,0,0,0
+Chat,Low,Technical issue,Closed,33,33,0,0,33,105,16,11,15,553980
+Chat,Low,Technical issue,Open,37,0,0,0,0,0,0,0,0,0
+Chat,Low,Technical issue,Pending Customer Response,33,33,0,0,0,0,0,0,0,0
+Chat,Medium,Billing inquiry,Closed,28,28,0,0,28,78,11,13,11,315000
+Chat,Medium,Billing inquiry,Open,30,0,0,0,0,0,0,0,0,0
+Chat,Medium,Billing inquiry,Pending Customer Response,50,50,0,0,0,0,0,0,0,0
+Chat,Medium,Cancellation request,Closed,42,42,0,0,42,135,18,14,24,629100
+Chat,Medium,Cancellation request,Open,33,0,0,0,0,0,0,0,0,0
+Chat,Medium,Cancellation request,Pending Customer Response,36,36,0,0,0,0,0,0,0,0
+Chat,Medium,Product inquiry,Closed,29,29,0,0,29,90,9,11,14,310260
+Chat,Medium,Product inquiry,Open,32,0,0,0,0,0,0,0,0,0
+Chat,Medium,Product inquiry,Pending Customer Response,47,47,0,0,0,0,0,0,0,0
+Chat,Medium,Refund request,Closed,34,34,0,0,34,94,11,15,17,296700
+Chat,Medium,Refund request,Open,39,0,0,0,0,0,0,0,0,0
+Chat,Medium,Refund request,Pending Customer Response,35,35,0,0,0,0,0,0,0,0
+Chat,Medium,Technical issue,Closed,30,30,0,0,30,87,7,11,11,235440
+Chat,Medium,Technical issue,Open,48,0,0,0,0,0,0,0,0,0
+Chat,Medium,Technical issue,Pending Customer Response,38,38,0,0,0,0,0,0,0,0
+Email,Critical,Billing inquiry,Closed,29,29,0,0,29,84,9,13,18,481860
+Email,Critical,Billing inquiry,Open,44,0,44,44,0,0,0,0,0,0
+Email,Critical,Billing inquiry,Pending Customer Response,39,39,0,39,0,0,0,0,0,0
+Email,Critical,Cancellation request,Closed,45,45,0,0,45,123,15,23,22,660840
+Email,Critical,Cancellation request,Open,41,0,41,41,0,0,0,0,0,0
+Email,Critical,Cancellation request,Pending Customer Response,42,42,0,42,0,0,0,0,0,0
+Email,Critical,Product inquiry,Closed,40,40,0,0,40,107,12,20,15,312360
+Email,Critical,Product inquiry,Open,33,0,33,33,0,0,0,0,0,0
+Email,Critical,Product inquiry,Pending Customer Response,41,41,0,41,0,0,0,0,0,0
+Email,Critical,Refund request,Closed,39,39,0,0,39,120,18,16,22,633480
+Email,Critical,Refund request,Open,39,0,39,39,0,0,0,0,0,0
+Email,Critical,Refund request,Pending Customer Response,37,37,0,37,0,0,0,0,0,0
+Email,Critical,Technical issue,Closed,36,36,0,0,36,101,12,15,21,544500
+Email,Critical,Technical issue,Open,35,0,35,35,0,0,0,0,0,0
+Email,Critical,Technical issue,Pending Customer Response,31,31,0,31,0,0,0,0,0,0
+Email,High,Billing inquiry,Closed,30,30,0,0,30,94,12,14,11,364440
+Email,High,Billing inquiry,Open,32,0,32,32,0,0,0,0,0,0
+Email,High,Billing inquiry,Pending Customer Response,24,24,0,24,0,0,0,0,0,0
+Email,High,Cancellation request,Closed,34,34,0,0,34,86,7,19,16,498060
+Email,High,Cancellation request,Open,36,0,36,36,0,0,0,0,0,0
+Email,High,Cancellation request,Pending Customer Response,25,25,0,25,0,0,0,0,0,0
+Email,High,Product inquiry,Closed,35,35,0,0,35,125,22,8,13,378120
+Email,High,Product inquiry,Open,34,0,34,34,0,0,0,0,0,0
+Email,High,Product inquiry,Pending Customer Response,35,35,0,35,0,0,0,0,0,0
+Email,High,Refund request,Closed,46,46,0,0,46,134,20,22,28,851340
+Email,High,Refund request,Open,27,0,27,27,0,0,0,0,0,0
+Email,High,Refund request,Pending Customer Response,33,33,0,33,0,0,0,0,0,0
+Email,High,Technical issue,Closed,29,29,0,0,29,83,10,14,20,474300
+Email,High,Technical issue,Open,44,0,44,44,0,0,0,0,0,0
+Email,High,Technical issue,Pending Customer Response,40,40,0,40,0,0,0,0,0,0
+Email,Low,Billing inquiry,Closed,37,37,0,0,37,110,17,15,17,357540
+Email,Low,Billing inquiry,Open,31,0,0,0,0,0,0,0,0,0
+Email,Low,Billing inquiry,Pending Customer Response,31,31,0,0,0,0,0,0,0,0
+Email,Low,Cancellation request,Closed,33,33,0,0,33,96,14,14,20,700560
+Email,Low,Cancellation request,Open,29,0,0,0,0,0,0,0,0,0
+Email,Low,Cancellation request,Pending Customer Response,44,44,0,0,0,0,0,0,0,0
+Email,Low,Product inquiry,Closed,30,30,0,0,30,82,10,13,15,339960
+Email,Low,Product inquiry,Open,39,0,0,0,0,0,0,0,0,0
+Email,Low,Product inquiry,Pending Customer Response,39,39,0,0,0,0,0,0,0,0
+Email,Low,Refund request,Closed,44,44,0,0,44,137,19,17,22,653280
+Email,Low,Refund request,Open,32,0,0,0,0,0,0,0,0,0
+Email,Low,Refund request,Pending Customer Response,43,43,0,0,0,0,0,0,0,0
+Email,Low,Technical issue,Closed,30,30,0,0,30,96,15,11,13,429000
+Email,Low,Technical issue,Open,29,0,0,0,0,0,0,0,0,0
+Email,Low,Technical issue,Pending Customer Response,34,34,0,0,0,0,0,0,0,0
+Email,Medium,Billing inquiry,Closed,38,38,0,0,38,118,17,16,20,473340
+Email,Medium,Billing inquiry,Open,36,0,0,0,0,0,0,0,0,0
+Email,Medium,Billing inquiry,Pending Customer Response,34,34,0,0,0,0,0,0,0,0
+Email,Medium,Cancellation request,Closed,42,42,0,0,42,136,18,13,27,631920
+Email,Medium,Cancellation request,Open,36,0,0,0,0,0,0,0,0,0
+Email,Medium,Cancellation request,Pending Customer Response,41,41,0,0,0,0,0,0,0,0
+Email,Medium,Product inquiry,Closed,21,21,0,0,21,56,8,10,14,458520
+Email,Medium,Product inquiry,Open,39,0,0,0,0,0,0,0,0,0
+Email,Medium,Product inquiry,Pending Customer Response,41,41,0,0,0,0,0,0,0,0
+Email,Medium,Refund request,Closed,42,42,0,0,42,121,14,18,23,574200
+Email,Medium,Refund request,Open,40,0,0,0,0,0,0,0,0,0
+Email,Medium,Refund request,Pending Customer Response,33,33,0,0,0,0,0,0,0,0
+Email,Medium,Technical issue,Closed,40,40,0,0,40,125,16,12,17,438960
+Email,Medium,Technical issue,Open,25,0,0,0,0,0,0,0,0,0
+Email,Medium,Technical issue,Pending Customer Response,35,35,0,0,0,0,0,0,0,0
+Phone,Critical,Billing inquiry,Closed,42,42,0,0,42,123,18,20,18,451740
+Phone,Critical,Billing inquiry,Open,31,0,31,31,0,0,0,0,0,0
+Phone,Critical,Billing inquiry,Pending Customer Response,38,38,0,38,0,0,0,0,0,0
+Phone,Critical,Cancellation request,Closed,35,35,0,0,35,98,12,16,17,491700
+Phone,Critical,Cancellation request,Open,26,0,26,26,0,0,0,0,0,0
+Phone,Critical,Cancellation request,Pending Customer Response,34,34,0,34,0,0,0,0,0,0
+Phone,Critical,Product inquiry,Closed,41,41,0,0,41,122,14,17,18,490020
+Phone,Critical,Product inquiry,Open,36,0,36,36,0,0,0,0,0,0
+Phone,Critical,Product inquiry,Pending Customer Response,31,31,0,31,0,0,0,0,0,0
+Phone,Critical,Refund request,Closed,40,40,0,0,40,114,15,16,15,358440
+Phone,Critical,Refund request,Open,38,0,38,38,0,0,0,0,0,0
+Phone,Critical,Refund request,Pending Customer Response,34,34,0,34,0,0,0,0,0,0
+Phone,Critical,Technical issue,Closed,31,31,0,0,31,89,11,15,16,348780
+Phone,Critical,Technical issue,Open,29,0,29,29,0,0,0,0,0,0
+Phone,Critical,Technical issue,Pending Customer Response,40,40,0,40,0,0,0,0,0,0
+Phone,High,Billing inquiry,Closed,31,31,0,0,31,88,11,15,14,292020
+Phone,High,Billing inquiry,Open,46,0,46,46,0,0,0,0,0,0
+Phone,High,Billing inquiry,Pending Customer Response,26,26,0,26,0,0,0,0,0,0
+Phone,High,Cancellation request,Closed,29,29,0,0,29,97,15,8,12,184440
+Phone,High,Cancellation request,Open,37,0,37,37,0,0,0,0,0,0
+Phone,High,Cancellation request,Pending Customer Response,29,29,0,29,0,0,0,0,0,0
+Phone,High,Product inquiry,Closed,34,34,0,0,34,112,15,11,16,451380
+Phone,High,Product inquiry,Open,21,0,21,21,0,0,0,0,0,0
+Phone,High,Product inquiry,Pending Customer Response,36,36,0,36,0,0,0,0,0,0
+Phone,High,Refund request,Closed,31,31,0,0,31,71,6,19,13,487260
+Phone,High,Refund request,Open,41,0,41,41,0,0,0,0,0,0
+Phone,High,Refund request,Pending Customer Response,36,36,0,36,0,0,0,0,0,0
+Phone,High,Technical issue,Closed,47,47,0,0,47,152,20,13,25,675960
+Phone,High,Technical issue,Open,35,0,35,35,0,0,0,0,0,0
+Phone,High,Technical issue,Pending Customer Response,33,33,0,33,0,0,0,0,0,0
+Phone,Low,Billing inquiry,Closed,26,26,0,0,26,77,11,12,10,253020
+Phone,Low,Billing inquiry,Open,35,0,0,0,0,0,0,0,0,0
+Phone,Low,Billing inquiry,Pending Customer Response,31,31,0,0,0,0,0,0,0,0
+Phone,Low,Cancellation request,Closed,21,21,0,0,21,61,6,9,10,350340
+Phone,Low,Cancellation request,Open,44,0,0,0,0,0,0,0,0,0
+Phone,Low,Cancellation request,Pending Customer Response,43,43,0,0,0,0,0,0,0,0
+Phone,Low,Product inquiry,Closed,23,23,0,0,23,71,10,7,13,324000
+Phone,Low,Product inquiry,Open,31,0,0,0,0,0,0,0,0,0
+Phone,Low,Product inquiry,Pending Customer Response,35,35,0,0,0,0,0,0,0,0
+Phone,Low,Refund request,Closed,33,33,0,0,33,105,15,11,19,432360
+Phone,Low,Refund request,Open,38,0,0,0,0,0,0,0,0,0
+Phone,Low,Refund request,Pending Customer Response,30,30,0,0,0,0,0,0,0,0
+Phone,Low,Technical issue,Closed,35,35,0,0,35,101,14,18,17,464640
+Phone,Low,Technical issue,Open,46,0,0,0,0,0,0,0,0,0
+Phone,Low,Technical issue,Pending Customer Response,28,28,0,0,0,0,0,0,0,0
+Phone,Medium,Billing inquiry,Closed,38,38,0,0,38,112,18,18,20,487800
+Phone,Medium,Billing inquiry,Open,40,0,0,0,0,0,0,0,0,0
+Phone,Medium,Billing inquiry,Pending Customer Response,50,50,0,0,0,0,0,0,0,0
+Phone,Medium,Cancellation request,Closed,33,33,0,0,33,98,10,10,13,332760
+Phone,Medium,Cancellation request,Open,46,0,0,0,0,0,0,0,0,0
+Phone,Medium,Cancellation request,Pending Customer Response,49,49,0,0,0,0,0,0,0,0
+Phone,Medium,Product inquiry,Closed,49,49,0,0,49,150,22,18,20,628440
+Phone,Medium,Product inquiry,Open,42,0,0,0,0,0,0,0,0,0
+Phone,Medium,Product inquiry,Pending Customer Response,45,45,0,0,0,0,0,0,0,0
+Phone,Medium,Refund request,Closed,34,34,0,0,34,97,11,14,21,564060
+Phone,Medium,Refund request,Open,36,0,0,0,0,0,0,0,0,0
+Phone,Medium,Refund request,Pending Customer Response,36,36,0,0,0,0,0,0,0,0
+Phone,Medium,Technical issue,Closed,38,38,0,0,38,102,12,18,20,482160
+Phone,Medium,Technical issue,Open,38,0,0,0,0,0,0,0,0,0
+Phone,Medium,Technical issue,Pending Customer Response,21,21,0,0,0,0,0,0,0,0
+Social media,Critical,Billing inquiry,Closed,35,35,0,0,35,101,12,14,24,635700
+Social media,Critical,Billing inquiry,Open,28,0,28,28,0,0,0,0,0,0
+Social media,Critical,Billing inquiry,Pending Customer Response,31,31,0,31,0,0,0,0,0,0
+Social media,Critical,Cancellation request,Closed,37,37,0,0,37,125,18,10,22,508860
+Social media,Critical,Cancellation request,Open,37,0,37,37,0,0,0,0,0,0
+Social media,Critical,Cancellation request,Pending Customer Response,37,37,0,37,0,0,0,0,0,0
+Social media,Critical,Product inquiry,Closed,34,34,0,0,34,95,11,14,15,519720
+Social media,Critical,Product inquiry,Open,27,0,27,27,0,0,0,0,0,0
+Social media,Critical,Product inquiry,Pending Customer Response,35,35,0,35,0,0,0,0,0,0
+Social media,Critical,Refund request,Closed,36,36,0,0,36,108,12,14,17,535080
+Social media,Critical,Refund request,Open,38,0,38,38,0,0,0,0,0,0
+Social media,Critical,Refund request,Pending Customer Response,45,45,0,45,0,0,0,0,0,0
+Social media,Critical,Technical issue,Closed,41,41,0,0,41,122,14,14,28,762420
+Social media,Critical,Technical issue,Open,36,0,36,36,0,0,0,0,0,0
+Social media,Critical,Technical issue,Pending Customer Response,31,31,0,31,0,0,0,0,0,0
+Social media,High,Billing inquiry,Closed,37,37,0,0,37,110,16,15,16,292920
+Social media,High,Billing inquiry,Open,32,0,32,32,0,0,0,0,0,0
+Social media,High,Billing inquiry,Pending Customer Response,36,36,0,36,0,0,0,0,0,0
+Social media,High,Cancellation request,Closed,20,20,0,0,20,62,10,9,11,270120
+Social media,High,Cancellation request,Open,41,0,41,41,0,0,0,0,0,0
+Social media,High,Cancellation request,Pending Customer Response,38,38,0,38,0,0,0,0,0,0
+Social media,High,Product inquiry,Closed,32,32,0,0,32,97,12,10,19,499200
+Social media,High,Product inquiry,Open,41,0,41,41,0,0,0,0,0,0
+Social media,High,Product inquiry,Pending Customer Response,28,28,0,28,0,0,0,0,0,0
+Social media,High,Refund request,Closed,40,40,0,0,40,109,13,20,20,760740
+Social media,High,Refund request,Open,33,0,33,33,0,0,0,0,0,0
+Social media,High,Refund request,Pending Customer Response,49,49,0,49,0,0,0,0,0,0
+Social media,High,Technical issue,Closed,41,41,0,0,41,105,10,23,20,571560
+Social media,High,Technical issue,Open,43,0,43,43,0,0,0,0,0,0
+Social media,High,Technical issue,Pending Customer Response,41,41,0,41,0,0,0,0,0,0
+Social media,Low,Billing inquiry,Closed,35,35,0,0,35,115,15,10,16,474420
+Social media,Low,Billing inquiry,Open,37,0,0,0,0,0,0,0,0,0
+Social media,Low,Billing inquiry,Pending Customer Response,36,36,0,0,0,0,0,0,0,0
+Social media,Low,Cancellation request,Closed,26,26,0,0,26,91,16,7,12,338340
+Social media,Low,Cancellation request,Open,33,0,0,0,0,0,0,0,0,0
+Social media,Low,Cancellation request,Pending Customer Response,42,42,0,0,0,0,0,0,0,0
+Social media,Low,Product inquiry,Closed,37,37,0,0,37,103,13,15,23,750480
+Social media,Low,Product inquiry,Open,31,0,0,0,0,0,0,0,0,0
+Social media,Low,Product inquiry,Pending Customer Response,41,41,0,0,0,0,0,0,0,0
+Social media,Low,Refund request,Closed,37,37,0,0,37,108,14,17,15,406800
+Social media,Low,Refund request,Open,34,0,0,0,0,0,0,0,0,0
+Social media,Low,Refund request,Pending Customer Response,41,41,0,0,0,0,0,0,0,0
+Social media,Low,Technical issue,Closed,40,40,0,0,40,113,14,19,21,640560
+Social media,Low,Technical issue,Open,39,0,0,0,0,0,0,0,0,0
+Social media,Low,Technical issue,Pending Customer Response,29,29,0,0,0,0,0,0,0,0
+Social media,Medium,Billing inquiry,Closed,29,29,0,0,29,86,10,12,14,486840
+Social media,Medium,Billing inquiry,Open,25,0,0,0,0,0,0,0,0,0
+Social media,Medium,Billing inquiry,Pending Customer Response,36,36,0,0,0,0,0,0,0,0
+Social media,Medium,Cancellation request,Closed,25,25,0,0,25,72,8,9,8,185580
+Social media,Medium,Cancellation request,Open,39,0,0,0,0,0,0,0,0,0
+Social media,Medium,Cancellation request,Pending Customer Response,38,38,0,0,0,0,0,0,0,0
+Social media,Medium,Product inquiry,Closed,41,41,0,0,41,131,17,12,19,446340
+Social media,Medium,Product inquiry,Open,32,0,0,0,0,0,0,0,0,0
+Social media,Medium,Product inquiry,Pending Customer Response,23,23,0,0,0,0,0,0,0,0
+Social media,Medium,Refund request,Closed,31,31,0,0,31,98,13,10,14,476760
+Social media,Medium,Refund request,Open,29,0,0,0,0,0,0,0,0,0
+Social media,Medium,Refund request,Pending Customer Response,31,31,0,0,0,0,0,0,0,0
+Social media,Medium,Technical issue,Closed,30,30,0,0,30,80,8,15,14,349380
+Social media,Medium,Technical issue,Open,42,0,0,0,0,0,0,0,0,0
+Social media,Medium,Technical issue,Pending Customer Response,52,52,0,0,0,0,0,0,0,0
