@@ -110,7 +110,7 @@ h2{font-size:clamp(42px,5.7vw,87px);line-height:.99;max-width:900px}h2 em{font-s
 @media(min-width:761px){
  .hero-inner{padding-block:clamp(9px,1.5svh,22px);gap:clamp(22px,3.2vw,50px)}
  .hero-title{font-size:clamp(61px,min(6.15vw,12.15svh),105px);line-height:.84;margin-bottom:clamp(13px,1.65svh,19px)}
- .hero .eyebrow{margin-bottom:clamp(10px,1.5svh,16px)}
+ .hero-copy{padding-top:clamp(25px,3.7svh,32px)}
  .hero-copy h1{font-size:clamp(25px,min(2.55vw,4.75svh),38px);line-height:1.08}
  .hero .standfirst{font-size:clamp(15px,1.15vw,17px);line-height:1.43;margin:10px 0 12px}
  .hero-actions{margin-top:12px}
@@ -127,7 +127,7 @@ h2{font-size:clamp(42px,5.7vw,87px);line-height:.99;max-width:900px}h2 em{font-s
  .hero-disclaimer{padding-block:7px}
  .hero-inner{padding-block:8px}
  .hero-title{font-size:clamp(53px,min(5.8vw,11.6svh),87px);margin-bottom:12px}
- .hero .eyebrow{margin-bottom:9px}
+ .hero-copy{padding-top:24px}
  .hero-copy h1{font-size:clamp(24px,min(2.45vw,4.5svh),32px)}
  .hero .standfirst{font-size:15px;line-height:1.38;margin:9px 0 11px}
  .hero .button{min-height:38px;padding:8px 13px}
@@ -138,18 +138,9 @@ h2{font-size:clamp(42px,5.7vw,87px);line-height:.99;max-width:900px}h2 em{font-s
 }
 
 
-/* Mobile editorial direction: asymmetric two-line wordmark and an analyst's
-   typewriter-style field note. Desktop and the live data sculpture are untouched. */
+/* Mobile editorial direction: asymmetric two-line wordmark with a clear top inset. */
 @media(max-width:760px){
- .hero-inner{padding-top:26px;gap:25px}
- .hero-copy .eyebrow{
-  font-family:"Courier New",Courier,ui-monospace,monospace;
-  font-size:clamp(10.5px,3vw,13px);font-weight:500;line-height:1.4;
-  letter-spacing:0;word-spacing:-.16em;text-transform:uppercase;white-space:nowrap;color:#d2e3f0;
-  -webkit-text-stroke:.12px currentColor;
-  gap:8px;margin-bottom:20px
- }
- .hero-copy .eyebrow .signal{width:7px;height:7px;flex-basis:7px}
+ .hero-inner{padding-top:60px;gap:25px}
  .hero-title{
   font-size:clamp(49px,17.4vw,94px);font-weight:700;
   line-height:1.02;letter-spacing:-.07em;margin:0 0 24px
@@ -169,6 +160,5 @@ h2{font-size:clamp(42px,5.7vw,87px);line-height:.99;max-width:900px}h2 em{font-s
  .hero-actions .button{min-height:44px;padding:10px 15px}
 }
 @media(max-width:300px){
- .hero-copy .eyebrow{font-size:10px;white-space:normal}
  .hero-title{font-size:46px}
 }
