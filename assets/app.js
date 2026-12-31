@@ -159,7 +159,7 @@
       const cell=el("div","column-item"), scale=el("div","column-scale"), fill=el("div","column-fill"+(item.color?" "+item.color:""));
       const val=el("strong","column-value",item.label??fmt(item.v));
       if(item.label==="—") cell.classList.add("not-eligible");
-      fill.style.height=(item.v/max*100)+"%"; fill.append(val);scale.append(fill);
+      fill.style.height=(item.v/max*100)+"%"; fill.style.setProperty("--bar-size",(item.v/max*100)+"%"); fill.append(val);scale.append(fill);
       cell.append(scale,el("span","column-name",item.name));
       if(item.title) cell.title=item.title;
       plot.append(cell);
