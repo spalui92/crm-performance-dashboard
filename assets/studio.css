@@ -144,8 +144,9 @@ h2{font-size:clamp(42px,5.7vw,87px);line-height:.99;max-width:900px}h2 em{font-s
  .hero-inner{padding-top:26px;gap:25px}
  .hero-copy .eyebrow{
   font-family:"Courier New",Courier,ui-monospace,monospace;
-  font-size:clamp(10.5px,3vw,13px);font-weight:500;line-height:1.4;
-  letter-spacing:.015em;text-transform:lowercase;white-space:nowrap;
+  font-size:clamp(11px,calc(4.3vw - 2.1px),15px);font-weight:500;line-height:1.4;
+  letter-spacing:0;text-transform:uppercase;white-space:nowrap;color:#d2e3f0;
+  -webkit-text-stroke:.12px currentColor;
   gap:8px;margin-bottom:20px
  }
  .hero-copy .eyebrow .signal{width:7px;height:7px;flex-basis:7px}
